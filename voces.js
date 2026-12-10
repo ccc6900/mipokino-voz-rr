@@ -1,5 +1,5 @@
 const Voces=(()=>{
-const perfiles=[{id:'masculina',nombre:'Masculina (sistema)',pitch:.8},{id:'femenina',nombre:'Femenina (sistema)',pitch:1.2}];
+const perfiles=[{id:'masculina',nombre:'Masculina (sistema)',pitch:.8},{id:'femenina',nombre:'Femenina (sistema)',pitch:1.2},{id:'rr',nombre:'RR (voz clonada)',carpeta:'voces%20pokino',extension:'mp3'}];
 // Añadir perfiles grabados: {id:'locutor',nombre:'Locutor',carpeta:'voces/locutor',extension:'mp3'}
 let config={voz:'masculina',volumen:1,silencio:false};try{Object.assign(config,JSON.parse(localStorage.getItem('mipokino-voz')||'{}'));}catch{}
 let audio=null,turno=0;
